@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.logo {
+    font-size: 60px; /* maior */
+    font-weight: bold;
+}
+
+.logo span {
+    color: yellow;
+}
+
+/* MAIN */
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 60px; /* mais espaço */
+    padding: 40px;
+}
+
+/* COLUNAS */
+.coluna-texto, .coluna-imagem {
+    width: 50%;
+}
+
+/* TEXTO */
+.coluna-texto h1 {
+    font-size: 42px; /* maior destaque */
+    margin-bottom: 20px;
+    color: white;
+}
+
+.coluna-texto p {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 15px; /* maior */
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+/* BOTÃO */
+button {
+    padding: 16px;
+    border: none;
+    background: #ff3d00;
+    color: white;
+    border-radius: 8px;
+    font-size: 18px; /* maior */
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c62828;
+    transform: scale(1.08);
+}
+
+/* IMAGEM */
+.coluna-imagem img {
+    width: 100%;
+    max-width: 500px; /* maior */
+    filter: drop-shadow(15px 15px 30px rgba(0,0,0,0.4));
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
